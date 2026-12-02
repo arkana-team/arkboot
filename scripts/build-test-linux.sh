@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/usr/bin/env bash
 # Pin the test source and keep it on disk: /tmp may be a RAM-backed filesystem.
 set -eu
 cd "$(dirname "$0")/.."
